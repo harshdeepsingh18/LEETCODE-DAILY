@@ -20,6 +20,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0485-max-consecutive-ones) |
+| [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1470-shuffle-the-array) |
@@ -118,6 +119,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
