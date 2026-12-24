@@ -20,6 +20,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0485-max-consecutive-ones) |
+| [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
@@ -83,6 +84,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
+| [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
@@ -196,4 +198,12 @@
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
