@@ -12,6 +12,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0217-contains-duplicate) |
@@ -56,6 +57,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0344-reverse-string) |
@@ -137,6 +139,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0033-search-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0350-intersection-of-two-arrays-ii) |
