@@ -1,32 +1,36 @@
-# 9. Palindrome Number
+<h2><a href="https://leetcode.com/problems/palindrome-number">9. Palindrome Number</a></h2><h3>Easy</h3><hr><p>Given an integer <code>x</code>, return <code>true</code> if <code>x</code> is a <span data-keyword="palindrome-integer"><strong>palindrome</strong></span>, and <code>false</code> otherwise.</p>
 
-- **Difficulty:** Easy
-- **LeetCode:** https://leetcode.com/problems/palindrome-number/
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-## Description
+<pre>
+<strong>Input:</strong> x = 121
+<strong>Output:</strong> true
+<strong>Explanation:</strong> 121 reads as 121 from left to right and from right to left.
+</pre>
 
-Given an integer `x`, return `true` if its decimal representation reads the same forward and backward; otherwise, return `false`. Negative numbers are not palindromes.
+<p><strong class="example">Example 2:</strong></p>
 
-## Examples
+<pre>
+<strong>Input:</strong> x = -121
+<strong>Output:</strong> false
+<strong>Explanation:</strong> From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.
+</pre>
 
-**Example 1**
-```text
-Input: x = 121
-Output: true
-```
+<p><strong class="example">Example 3:</strong></p>
 
-**Example 2**
-```text
-Input: x = -121
-Output: false
-```
+<pre>
+<strong>Input:</strong> x = 10
+<strong>Output:</strong> false
+<strong>Explanation:</strong> Reads 01 from right to left. Therefore it is not a palindrome.
+</pre>
 
-**Example 3**
-```text
-Input: x = 10
-Output: false
-```
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-## Constraints
+<ul>
+	<li><code>-2<sup>31</sup>&nbsp;&lt;= x &lt;= 2<sup>31</sup>&nbsp;- 1</code></li>
+</ul>
 
-- `-2^31 <= x <= 2^31 - 1`
+<p>&nbsp;</p>
+<strong>Follow up:</strong> Could you solve it without converting the integer to a string?
