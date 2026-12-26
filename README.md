@@ -33,6 +33,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
@@ -55,6 +56,7 @@
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
@@ -84,6 +86,7 @@
 | [0268-missing-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [3783-mirror-distance-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3783-mirror-distance-of-an-integer) |
 ## Sorting
 |  |
@@ -177,6 +180,7 @@
 | [0169-majority-element](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0387-first-unique-character-in-a-string) |
+| [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
