@@ -88,6 +88,7 @@
 | [0509-fibonacci-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
+| [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [3783-mirror-distance-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3783-mirror-distance-of-an-integer) |
 ## Sorting
 |  |
@@ -149,6 +150,7 @@
 | [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1732-find-the-highest-altitude) |
+| [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 ## Matrix
 |  |
 | ------- |
