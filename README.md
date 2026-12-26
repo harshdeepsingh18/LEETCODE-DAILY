@@ -25,6 +25,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -95,6 +96,7 @@
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## String
 |  |
@@ -219,5 +221,10 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
