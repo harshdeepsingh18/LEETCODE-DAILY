@@ -27,6 +27,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1672-richest-customer-wealth) |
@@ -50,6 +51,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
@@ -93,6 +95,7 @@
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## String
 |  |
 | ------- |
@@ -216,4 +219,5 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
