@@ -81,6 +81,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0231-power-of-two) |
