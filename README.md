@@ -66,6 +66,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2341-maximum-number-of-pairs-in-array) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2423-remove-letter-to-equalize-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -134,6 +135,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2000-reverse-prefix-of-word](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2000-reverse-prefix-of-word) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2423-remove-letter-to-equalize-frequency) |
 ## Stack
 |  |
 | ------- |
@@ -200,6 +202,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2341-maximum-number-of-pairs-in-array) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2423-remove-letter-to-equalize-frequency) |
 ## Queue
 |  |
 | ------- |
