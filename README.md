@@ -257,4 +257,8 @@
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
