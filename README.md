@@ -103,6 +103,7 @@
 | [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2119-a-number-after-a-double-reversal) |
+| [2413-smallest-even-multiple](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2413-smallest-even-multiple) |
 | [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3783-mirror-distance-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3783-mirror-distance-of-an-integer) |
@@ -285,6 +286,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2413-smallest-even-multiple](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2413-smallest-even-multiple) |
 ## Euclidean Algorithm
 |  |
 | ------- |
