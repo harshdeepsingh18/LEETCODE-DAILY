@@ -108,6 +108,7 @@
 | [2469-convert-the-temperature](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2651-calculate-delayed-arrival-time](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2652-sum-multiples) |
 | [3783-mirror-distance-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3783-mirror-distance-of-an-integer) |
 ## Sorting
