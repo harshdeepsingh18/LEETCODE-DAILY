@@ -41,6 +41,7 @@
 | [1732-find-the-highest-altitude](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
 | [1929-concatenation-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1929-concatenation-of-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3925-concatenate-array-with-reverse) |
@@ -100,6 +101,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2119-a-number-after-a-double-reversal) |
 | [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -282,4 +284,13 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
