@@ -106,6 +106,7 @@
 | [2413-smallest-even-multiple](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2413-smallest-even-multiple) |
 | [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2652-sum-multiples](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2652-sum-multiples) |
 | [3783-mirror-distance-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/3783-mirror-distance-of-an-integer) |
 ## Sorting
 |  |
