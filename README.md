@@ -104,6 +104,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2652-sum-multiples) |
