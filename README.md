@@ -92,6 +92,7 @@
 | [0013-roman-to-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -145,6 +146,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0258-add-digits) |
 | [0657-robot-return-to-origin](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0657-robot-return-to-origin) |
 | [0844-backspace-string-compare](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -268,4 +270,8 @@
 | [1667-fix-names-in-a-table](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1757-recyclable-and-low-fat-products) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
