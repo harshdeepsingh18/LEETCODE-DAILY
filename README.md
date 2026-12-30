@@ -104,6 +104,7 @@
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2119-a-number-after-a-double-reversal) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2235-add-two-integers](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2469-convert-the-temperature) |
@@ -129,6 +130,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## String
 |  |
 | ------- |
@@ -261,6 +263,7 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Counting Sort
 |  |
 | ------- |
