@@ -326,4 +326,8 @@
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1952-three-divisors) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
