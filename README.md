@@ -61,6 +61,7 @@
 | [0383-ransom-note](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
+| [0771-jewels-and-stones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -150,6 +151,7 @@
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0392-is-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0657-robot-return-to-origin) |
+| [0771-jewels-and-stones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0844-backspace-string-compare) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1678-goal-parser-interpretation](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1678-goal-parser-interpretation) |
