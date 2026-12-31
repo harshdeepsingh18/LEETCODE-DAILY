@@ -41,6 +41,7 @@
 | [1732-find-the-highest-altitude](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
 | [1816-truncate-sentence](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1816-truncate-sentence) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -106,6 +107,7 @@
 | [1486-xor-operation-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2119-a-number-after-a-double-reversal) |
