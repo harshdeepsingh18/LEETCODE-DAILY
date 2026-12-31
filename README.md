@@ -100,6 +100,7 @@
 | [0509-fibonacci-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1486-xor-operation-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1952-three-divisors](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1952-three-divisors) |
@@ -235,6 +236,7 @@
 | [0268-missing-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
+| [1486-xor-operation-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1486-xor-operation-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
 ## Divide and Conquer
 |  |
