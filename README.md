@@ -40,6 +40,7 @@
 | [1672-richest-customer-wealth](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1748-sum-of-unique-elements) |
+| [1816-truncate-sentence](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1816-truncate-sentence) |
 | [1929-concatenation-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2206-divide-array-into-equal-pairs) |
@@ -151,6 +152,7 @@
 | [0844-backspace-string-compare](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0844-backspace-string-compare) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1678-goal-parser-interpretation](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1678-goal-parser-interpretation) |
+| [1816-truncate-sentence](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1816-truncate-sentence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2000-reverse-prefix-of-word](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/2000-reverse-prefix-of-word) |
