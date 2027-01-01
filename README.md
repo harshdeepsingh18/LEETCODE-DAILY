@@ -26,6 +26,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0896-monotonic-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1051-height-checker) |
@@ -212,6 +213,7 @@
 | [0367-valid-perfect-square](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String Matching
 |  |
 | ------- |
