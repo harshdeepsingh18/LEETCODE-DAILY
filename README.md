@@ -23,6 +23,7 @@
 | [0485-max-consecutive-ones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0977-squares-of-a-sorted-array) |
@@ -203,6 +204,7 @@
 | [0278-first-bad-version](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0704-binary-search) |
 ## String Matching
 |  |
 | ------- |
