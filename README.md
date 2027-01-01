@@ -66,6 +66,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0771-jewels-and-stones) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -108,6 +109,7 @@
 | [0342-power-of-four](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1486-xor-operation-in-an-array) |
@@ -354,4 +356,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/0069-sqrtx) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshdeepsingh18/LEETCODE-DAILY/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
